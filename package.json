@@ -1,12 +1,11 @@
 {
-  "name": "aidex-mcp",
+  "name": "@iflow-mcp/cscsoftware-aidex-mcp",
   "version": "1.9.0",
   "mcpName": "io.github.CSCSoftware/aidex",
   "description": "MCP Server for persistent code indexing. Gives AI assistants (Claude, Gemini, Copilot, Cursor) instant access to your codebase. 50x less context than grep.",
   "main": "build/index.js",
   "bin": {
-    "aidex": "build/index.js",
-    "aidex-mcp": "build/index.js"
+    "iflow-mcp-cscsoftware-aidex-mcp": "build/index.js"
   },
   "type": "module",
   "scripts": {
